@@ -14,7 +14,7 @@ body{
     color:#111;
 }
 
-/* ---------------- NAVBAR ---------------- */
+/* NAVBAR */
 nav{
     background:#002c4d;
     padding:20px 10%;
@@ -25,89 +25,110 @@ nav{
 nav h1{color:white;font-size:26px;font-weight:600;}
 nav ul{display:flex;gap:25px;list-style:none;}
 nav ul li a{
-    color:white;
-    text-decoration:none;
-    font-size:16px;
-    transition:.3s;
+    color:white;text-decoration:none;font-size:16px;transition:.3s;
 }
-nav ul li a:hover{ color:#66c2ff; }
+nav ul li a:hover{color:#66c2ff;}
 
-/* HEADER */
-header{
-    background:#013457;
-    color:#fff;
-    padding:60px 10%;
-    font-size:35px;
+/* ---------------- HOME SECTION ---------------- */
+.hero{
+    padding:80px 10%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+}
+.hero img{
+    width:42%;
+    border-radius:14px;
+    box-shadow:0 6px 25px rgba(0,0,0,0.18);
+}
+.hero-text h1{
+    font-size:40px;
     font-weight:600;
-    text-align:center;
+    color:#003a63;
+}
+.hero-text p{
+    margin-top:10px;font-size:18px;max-width:500px;
+}
+.hero button{
+    margin-top:18px;background:#004e80;color:white;
+    padding:12px 25px;border-radius:8px;font-size:16px;
+    border:none;cursor:pointer;transition:0.3s;
+}
+.hero button:hover{
+    background:#0077c2;transform:scale(1.05);
 }
 
-/* SECTION STYLE */
+/* SECTION */
 section{padding:60px 10%;}
 h2{color:#002c4d;font-size:30px;margin-bottom:10px;}
-p{font-size:17px;line-height:1.6;max-width:900px;}
+p{font-size:17px;line-height:1.6;}
 
-/* MISSION + VISION BOXES */
+/* PROBLEM SECTION */
+.problem-box{
+    background:white;padding:25px;border-radius:12px;
+    border-left:10px solid #005b94;
+    box-shadow:0 4px 16px rgba(0,0,0,0.12);
+}
+
+/* SOLUTION mission vision */
 .solution-boxes{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
-    margin-top:25px;
+    gap:25px;margin-top:25px;
 }
 .mission-card{
-    background:white;
-    padding:22px;
-    border-radius:12px;
+    background:white;padding:22px;border-radius:12px;
     box-shadow:0 4px 15px rgba(0,0,0,0.12);
 }
 .mission-card h3{
-    color:#003755;
-    margin-bottom:8px;
-    font-size:22px;
+    color:#003755;margin-bottom:8px;font-size:22px;
 }
 
-/* FEATURES GRID */
+/* FEATURES */
 .features{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:25px;
-    margin-top:30px;
+    gap:25px;margin-top:30px;
 }
-
 .card{
-    background:white;
-    border-radius:12px;
-    padding:20px;
-    text-align:center;
-    box-shadow:0 4px 14px rgba(0,0,0,0.1);
-    transition:0.25s;
+    background:white;border-radius:12px;padding:20px;text-align:center;
+    box-shadow:0 4px 14px rgba(0,0,0,0.1);transition:.25s;
 }
 .card:hover{
     transform:translateY(-6px);
     box-shadow:0 10px 25px rgba(0,0,0,0.18);
 }
 .card img{
-    width:100%;
-    height:160px;
-    object-fit:cover;
-    border-radius:10px;
-    margin-bottom:12px;
+    width:100%;height:160px;object-fit:cover;
+    border-radius:10px;margin-bottom:12px;
 }
+
+/* ================= CONTACT SECTION ================= */
+.contact-container{
+    display:flex;flex-wrap:wrap;gap:30px;justify-content:center;
+    margin-top:30px;
+}
+.contact-card{
+    background:white;padding:25px;border-radius:12px;width:350px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.12);
+}
+.contact-card h3{
+    margin-bottom:10px;font-size:22px;color:#003b63;
+}
+.contact-card p{line-height:1.6;margin:5px 0;}
+.contact-card b{color:#004d80;}
 
 /* FOOTER */
 footer{
-    background:#002c4d;
-    color:white;
-    text-align:center;
-    padding:18px;
-    font-size:14px;
-    margin-top:50px;
+    background:#002c4d;color:white;text-align:center;
+    padding:18px;margin-top:50px;font-size:14px;
 }
 </style>
 </head>
 
-
 <body>
+
 
 <!-- NAV -->
 <nav>
@@ -121,97 +142,129 @@ footer{
     </ul>
 </nav>
 
-<header>AI Smart Spectacles for Visually Impaired</header>
+
+<!-- ============ HOME SECTION ============ -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>Smart AI-Spectacles<br>Empowering the Visually Impaired</h1>
+        <p>SeeQuence makes the world accessible through sight simulated by intelligence.</p>
+        <button onclick="document.querySelector('#problem').scrollIntoView({behavior:'smooth'})">Learn More ↓</button>
+    </div>
+    <img src="images/good.png">
+</div>
 
 
-
-<!-- ----------------📌 PROBLEM ---------------- -->
+<!-- PROBLEM -->
 <section id="problem">
 <h2>Problem</h2>
+<div class="problem-box">
 <p>
-Visually impaired individuals struggle with navigation, awareness of obstacles, identifying objects & reading
-text in public environments. Existing devices are expensive and lack offline multi-language support.
+Millions of visually impaired people struggle in daily life due to lack of object awareness,
+difficulty reading text, inability to recognize faces, and unsafe navigation.
+Traditional aids lack contextual intelligence and rely heavily on internet or high cost equipment.
 </p>
+</div>
 </section>
 
 
-
-<!-- ----------------📌 SOLUTION + MISSION + VISION ---------------- -->
+<!-- SOLUTION -->
 <section id="solution">
 <h2>Solution</h2>
 <p>
-SeeQuence is an AI-powered smart spectacle that detects objects, reads printed text, recognizes faces
-and provides speech-based guidance — completely offline.  
-It aims to give visually impaired individuals the ability to move independently, confidently, and safely in the real world.
+SeeQuence is an AI-driven solution that processes everything offline — detects obstacles, reads printed text,
+recognizes faces, and navigates safely using voice feedback.
 </p>
 
 <div class="solution-boxes">
     <div class="mission-card">
         <h3>🎯 Our Mission</h3>
-        <p>
-        To empower blind and visually impaired individuals with real-time scene understanding, text reading,
-        and voice navigation — enabling independence, confidence, and equal access to the world.
-        </p>
+        <p>To empower blind & visually impaired individuals through intelligent real-time vision technology.</p>
     </div>
-
     <div class="mission-card">
         <h3>🚀 Our Vision</h3>
-        <p>
-        To become the most reliable and affordable assistive device in India and beyond, ensuring no person
-        is limited by sight. A future where technology gives vision back through intelligence.
-        </p>
+        <p>To create India's most affordable & scalable assistive eyewear that restores independence and confidence.</p>
     </div>
 </div>
-
 </section>
 
 
-
-<!-- ----------------📌 FEATURES ---------------- -->
+<!-- FEATURES -->
 <section id="features">
 <h2>Key Features</h2>
-
 <div class="features">
 
 <div class="card">
 <img src="images/DIRECTION.png">
 <b>Real-Time Object Detection</b>
-<p>Detect vehicles, poles, people & read directional boards (e.g. GO LEFT).</p>
+<p>Detect vehicles, people, poles & directional signs.</p>
 </div>
 
 <div class="card">
 <img src="images/ocr.png">
 <b>OCR → Text to Speech</b>
-<p>Scans newspapers, boards, books & reads aloud in real-time.</p>
+<p>Reads documents, boards & books instantly.</p>
 </div>
 
 <div class="card">
 <img src="images/face.png">
 <b>Face Recognition</b>
-<p>Recognize known faces such as family, friends and volunteers.</p>
+<p>Identifies familiar people with ease.</p>
 </div>
 
 <div class="card">
 <img src="images/lang.png">
-<b>Multilingual Support</b>
-<p>Speaks Hindi, Telugu, English, Tamil, Kannada, Bengali & more.</p>
+<b>10+ Indian Languages</b>
+<p>Supports Telugu, Hindi, English, Tamil and more.</p>
 </div>
 
 <div class="card">
 <img src="images/real.png">
-<b>Offline AI + Raspberry Pi</b>
-<p>No internet needed — fast on-device processing.</p>
+<b>Offline AI Processing</b>
+<p>Runs fully offline on Raspberry Pi.</p>
 </div>
 
 <div class="card">
 <img src="images/sos.png">
-<b>SOS Emergency Alert</b>
-<p>One-press trigger for emergency assistance + voice alert.</p>
+<b>Emergency SOS Mode</b>
+<p>One-tap emergency alert & location output.</p>
 </div>
 
 </div>
 </section>
 
+
+<!-- ================= CONTACT US SECTION ================= -->
+<section id="contact">
+<h2 style="text-align:center;">📞 Contact Us</h2>
+<p style="text-align:center;">For collaborations, research, partnerships or product access — reach us anytime.</p>
+
+<div class="contact-container">
+
+    <div class="contact-card">
+        <h3>📍 Location</h3>
+        <p><b>RGUKT RK Valley,</b><br> Kadapa, Andhra Pradesh, INDIA</p>
+        <h3>📩 Email</h3>
+        <p>koushikpadigala2@gmail.com</p>
+        <h3>📞 Phone</h3>
+        <p>+91 8919540219</p>
+    </div>
+
+    <div class="contact-right">
+            <h3>👥 Team Members</h3>
+            <ul>
+                <li>P Krishna Koushik — <span>koushikpadigala2@gmail.com</span></li>
+                <li>K Swarnanjali — <span>ksanjaliyadav@gmail.com</span></li>
+                <li>C V Ragamalika  — <span>ragamalikaiiit@gmail.com</span></li>
+                <li>S Khaja Baba — <span> shaik.khajababa.00@gmail.com</span></li>
+                <li>K Tharun Raj — <span>tharunrajvadayar@gmail.com</span></li>                
+                <li>M Shehanaz — <span>mohammadshehnaz5016@gmail.com</span></li>
+                <li>Bhavya Pasuluru — <span>bpasuluru@gmail.com</span></li>
+
+            </ul>
+        </div>
+
+</div>
+</section>
 
 
 <footer>© 2025 SeeQuence Team — Empowering Vision Through AI</footer>
